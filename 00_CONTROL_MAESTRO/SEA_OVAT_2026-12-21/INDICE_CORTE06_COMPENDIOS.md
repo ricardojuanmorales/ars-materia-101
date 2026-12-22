@@ -1,0 +1,10 @@
+# Índice Corte 06 · Compendios y evaluación
+C05 aprobado mediante AHE. C06 producido para revisión. Estado CANDIDATO, no piloto automático.
+- [Distribución y guía](../../19_IMPLEMENTACION_Y_DESPLIEGUE/SEA_OVAT_2026-12-21/COMPENDIOS_v0.1_CANDIDATOS/README.md)
+- [KIT_SEA_v0.1_CANDIDATO.zip](../../19_IMPLEMENTACION_Y_DESPLIEGUE/SEA_OVAT_2026-12-21/COMPENDIOS_v0.1_CANDIDATOS/KIT_SEA_v0.1_CANDIDATO.zip)
+- [KIT_VIRTUALIZACION_OVAT_v0.1_CANDIDATO.zip](../../19_IMPLEMENTACION_Y_DESPLIEGUE/SEA_OVAT_2026-12-21/COMPENDIOS_v0.1_CANDIDATOS/KIT_VIRTUALIZACION_OVAT_v0.1_CANDIDATO.zip)
+- [COMPENDIO_INTEGRAL_SEA_OVAT_v0.1_CANDIDATO.zip](../../19_IMPLEMENTACION_Y_DESPLIEGUE/SEA_OVAT_2026-12-21/COMPENDIOS_v0.1_CANDIDATOS/COMPENDIO_INTEGRAL_SEA_OVAT_v0.1_CANDIDATO.zip)
+- [AHE C05 y evaluación integral C06](../../18_DOCUMENTACION_ACTIVA/SEA_OVAT_2026-12-21/AHE_CORTE05_Y_EVALUACION_CORTE06.md)
+- [Prompt Maestro C05](INDICE_CORTE05_PROMPT_MAESTRO.md)
+- [Expediente rector](README.md)
+El ZIP Framework oficial se descarga aparte. Verificar permisos y controles antes de implementación. No modificar canon ni iniciar piloto sin aprobación específica.
